@@ -1,0 +1,11 @@
+Asymmetric search 
+• Imbalance between semantic information in input query and searchable 
+documents 
+• “Court cases about land sales” to search over case law documents 
+• Rely on learnings on LLMs rather than knowing exactly what needle to 
+search for
+• Select the right model 
+• Hypothetical Document Embeddings (HYDE) 
+• Generative model to construct hypothetical document
+411a.
+21

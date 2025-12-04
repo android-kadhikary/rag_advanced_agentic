@@ -1,0 +1,15 @@
+ A. Sync Local dev_python_core with Local main
+The most common way is to use git merge or git rebase. Rebase is often preferred for development branches as it keeps the history linear.
+
+Switch to the target branch:
+
+Bash
+
+git switch dev_python_core
+Option 1: Use Rebase (Cleaner History) This moves the starting point of dev_python_core to the tip of main.
+
+Bash
+
+git rebase main
+If you have conflicts, resolve them, git add ., and then git rebase --continue.
+    
